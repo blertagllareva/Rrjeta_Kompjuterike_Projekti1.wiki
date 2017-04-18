@@ -1,0 +1,1 @@
+Për të bërë një kërkesë, klienti duhet të dërgoj kërkesën përmes një UDP datagrami tek serveri. Nëse kërkesa është valide serveri kthen përgjigjjen përmes një UDP datagrami. Vetëm një kërkesë mund të dërgohet për një datagram.
